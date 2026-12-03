@@ -38,7 +38,7 @@ Create a `.env.local` file in the root directory with the following variables:
 
 ```env
 OPENAI_API_KEY=your_api_key_here
-OPENAI_MODEL=gpt-4o
+OPENAI_MODEL=gpt-6.1-terra
 ```
 
 3. Run the development server:
@@ -132,7 +132,7 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
   - Progressive data display
 
 - **Data Processing**
-  - OpenAI GPT-4 integration
+  - OpenAI GPT-6.1 Terra integration
   - JSON data management
   - Type-safe data transformation
   - Error boundary handling

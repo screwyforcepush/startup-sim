@@ -184,7 +184,7 @@ export async function POST(request: Request) {
 
           debugLog(`Calling OpenAI API for year ${year}`);
           const completion = await openai.chat.completions.create({
-            model: process.env.OPENAI_MODEL || 'gpt-4-1106-preview',
+            model: process.env.OPENAI_MODEL || 'gpt-6.1-terra',
             messages: [
               {
                 role: 'system',
